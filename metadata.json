@@ -1,0 +1,5 @@
+{
+  "name": "DevAgent IDE",
+  "description": "A vibrant, AI-powered web IDE designed to assist developers. It features an Agent Mode for high-level project building, a Plan Mode for visualizing project structure with mind maps, and intelligent Autocomplete to accelerate coding.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevAgent IDE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/prismjs@1.29.0/components/prism-core.min.js"></script>
+    <script src="https://unpkg.com/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/prismjs@1.29.0/themes/prism-okaidia.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <style>
+      /* For react-simple-code-editor */
+      .editor-container {
+        position: relative;
+        font-family: 'Fira Code', 'Dank Mono', 'Operator Mono', monospace;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .editor-textarea, .editor-pre {
+        margin: 0;
+        padding: 1rem;
+        border: 0;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+      }
+      .editor-textarea {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        resize: none;
+        color: inherit;
+        overflow: hidden;
+        background-color: transparent;
+        -webkit-text-fill-color: transparent;
+      }
+      .suggestion-text {
+        color: #555;
+      }
+      
+      /* For MindMap Component */
+      .node-box {
+        transition: transform 0.2s ease-out, box-shadow 0.2s ease-out, border-color 0.2s ease-out;
+      }
+      .node-box.is-hovered {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
+        border-color: #818cf8;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.553.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "prismjs/": "https://aistudiocdn.com/prismjs@^1.30.0/",
+    "d3": "https://aistudiocdn.com/d3@^7.9.0",
+    "react-simple-code-editor": "https://aistudiocdn.com/react-simple-code-editor@^0.14.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-900 text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      // After the DOM is loaded, replace the feather icons with SVG
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
